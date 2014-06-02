@@ -1,0 +1,11 @@
+### Game Dev Tycoon
+
+A business simulation game where you replay the history of game development. <a href="http://www.greenheartgames.com/app/game-dev-tycoon/">Game Dev Tycoon</a> was one of the first node-webkit powered games on Steam and uses <a href="https://github.com/greenheartgames/greenworks">greenworks</a> to integrate node-webkit with Steamworks. For a full list of libraries used see the <a href="http://www.greenheartgames.com/credits/game-dev-tycoon/">credits page</a>.
+
+![Game Dev Tycoon Screenshot](http://i.imgur.com/nPfKnmL.png?1)
+
+### Super Game Jam
+
+[Super Game Jam](http://supergamejam.com/) is an engaging new documentary series following some of the world’s most talented indie game developers doing what they do best. Filmed in five cities over a six month time period, each episode pairs two indie developers together for 48 hours and challenges them to create a game based on a theme suggested by their peers. The app was built on [Ember.js](http://emberjs.com/), [node-webkit](https://github.com/rogerwang/node-webkit), [Bootstrap](http://getbootstrap.com/) and [Greenworks](https://github.com/greenheartgames/greenworks).
+
+![SuperGameJam Screenshot](http://legrudgerugged.com/img/supergamejam-screen.png)
