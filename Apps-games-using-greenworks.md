@@ -11,3 +11,9 @@ A business simulation game where you replay the history of game development. <a 
 [Super Game Jam](http://supergamejam.com/) is an engaging new documentary series following some of the world’s most talented indie game developers doing what they do best. Filmed in five cities over a six month time period, each episode pairs two indie developers together for 48 hours and challenges them to create a game based on a theme suggested by their peers. The app was built on [Ember.js](http://emberjs.com/), [node-webkit](https://github.com/rogerwang/node-webkit), [Bootstrap](http://getbootstrap.com/) and [Greenworks](https://github.com/greenheartgames/greenworks).
 
 ![SuperGameJam Screenshot](http://legrudgerugged.com/img/supergamejam-screen.png)
+
+### A Wizard's Lizard
+
+[A Wizard's Lizard](http://www.wizardslizard.com/) is an action RPG with rogue-like (lite?) influences. As Raga,  a wizard's familiar and sword-wielding lizard, it's up to you save your master and the townsfolk of Amberfall from the clutches of Death. Built using [node-webkit](https://github.com/rogerwang/node-webkit) and using [greenworks](https://github.com/greenheartgames/greenworks) for the [Steam version](http://store.steampowered.com/app/280040/).
+
+![A Wizard's Lizard](http://www.wizardslizard.com/media/images/screenshots/1.jpg)
