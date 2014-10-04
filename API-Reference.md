@@ -18,6 +18,33 @@ Returns a `Boolean` whether Steam APIs were successfully initialized or not.
 
 Note: You need to launch and log in the Steam Client, and put `steam_appid.txt` under your app directory.
 
+###Greenworks.getSteamId()
+
+Returns an 'Object' represents extensive information of the current Steam user.
+
+* Result `Object`
+  * accountId `Integer`: Steam account ID
+  * staticAccountId `Integer`: Static steam ID
+  * screenName `String`:  Steam screen name
+  * level `Integer`: Steam level
+  * isValid `Boolean`: whether is a valid account
+  * type `Object`: represents user account type
+    * name `String`: User account type name
+    * value `Integer`: User account type id 
+  * flags `Object`: represents describing types of user account information
+    * anonymous `Boolean`: whether is an anonymous account
+    * anonymousGameServer `Boolean`: whether is an anonymous game server account
+    * anonymousGameServerLogin `Boolean`: whether is an anonymous game server account login request
+    * anonymousUser`Boolean`: whether is an anonymous user account
+    * chat `Boolean`: whether is a chat account
+    * clan `Boolean`: whether is a clan account
+    * consoleUser `Boolean`: whether is a console user(PSN) account
+    * contentServer `Boolean`: whether is a content server account
+    * gameServer `Boolean`: whether is a game server account
+    * individual  `Boolean`: whether is a individual account
+    * gameServerPersistent `Boolean`: whether is a persistent game server account
+    * lobby `Boolean`: whether is a lobby(chat) account
+
 ###Greenworks.saveTextFoFile(file_name, file_content, success_callback, error_callback)
 
 * `file_name` String
