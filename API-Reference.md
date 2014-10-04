@@ -83,3 +83,15 @@ Enables/Disables the cloud feature for the current app.
 * `error_callback` Function(err)
 
 The `achievement` represents the unlocked achievement in your game.
+
+###Greenworks.getCurrentGameLanguage()
+
+Returns a `String` represents the current language from Steam specifically set for the game.
+
+###Greenworks.getCurrentUILanguage()
+
+Returns a `String` represents the current language from Steam set in UI.
+
+###Greenworks.getCurrentGameInstallDir()
+
+Not implement yet.
