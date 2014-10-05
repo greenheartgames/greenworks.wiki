@@ -95,3 +95,12 @@ Returns a `String` represents the current language from Steam set in UI.
 ###Greenworks.getCurrentGameInstallDir()
 
 Not implement yet.
+
+###Greenworks.getNumberOfPlayers(success_callback, error_callback)
+
+* `success_callback` Function(num_of_players)
+  * `num_of_players` Integer: the current number of players on Steam.
+* `error_callback` Function(err)
+
+The API has 2s timeout restriction since Steam API callback is not invoked each time. If greenworks doesn't get the result in 2s, it will call the `error_callback`.
+ 
