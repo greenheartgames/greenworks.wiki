@@ -1,7 +1,7 @@
 The `greenworks` module gives you ability to access Steam APIs, a simple example:
 
 ```
-var greenworks = require('./greenworks-osx');
+var greenworks = require('./lib/greenworks');
 
 if (greenworks.initAPI()) {
   console.log('Steam API has been initalized.');
@@ -102,5 +102,11 @@ Not implement yet.
   * `num_of_players` Integer: the current number of players on Steam.
 * `error_callback` Function(err)
 
-The API has 2s timeout restriction since Steam API callback is not invoked each time. If greenworks doesn't get the result in 2s, it will call the `error_callback`.
- 
+###Greenworks.fileShare(file_name, success_callback, error_callback)
+
+* `file_name` String
+* `success_calback` Function(file_handle)
+  * `file_handle` Integer: The handle that can be shared with users and features
+* `error_callback` Function(err)
+
+
