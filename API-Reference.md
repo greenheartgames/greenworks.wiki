@@ -59,6 +59,14 @@ Returns an 'Object' represents extensive information of the current Steam user.
   * `file_content` String: represents the content of `file_name` file.
 * `error_callback` Function(err)
 
+###Greenworks.saveFilesToCloud(files_path, success_callback, [error_callback])
+
+* `files_path` Array of String 
+* `success_callback` Function()
+* `error_callback` Function(err)
+
+Writes mutilple local files to Steam Cloud. 
+
 ###Greenworks.isCloudEnabled()
 
 Returns a `Boolean` indicates whether cloud is enabled for the current app.
