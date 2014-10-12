@@ -117,4 +117,17 @@ Not implement yet.
   * `file_handle` Integer: The handle that can be shared with users and features
 * `error_callback` Function(err)
 
+###Greenworks.publishWorkshopFile(file_name, image_name, title, description, success_callback, [error_callback])
+
+* `file_name` String
+* `image_name` String
+* `title` String
+* `descrption` String
+* `success_callback` Function(publish_file_id)
+  * `publish_file_id` Integer: represents the published file id on Steam.
+* `error_callback` Function(err)
+
+Publish `file_name` workshop item on Steam. The files `file_name` and `image_name` need to be on Steam Cloud(Using `writeTextToFile` or `saveFilesToCloud` API) and get shared(Using `Greenworks.fileShare`) first.
+
+An empty String of `image_name` means no image for the workshp item. 
 
