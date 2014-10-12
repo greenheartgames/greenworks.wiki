@@ -122,7 +122,7 @@ Not implement yet.
 * `file_name` String
 * `image_name` String
 * `title` String
-* `descrption` String
+* `description` String
 * `success_callback` Function(publish_file_id)
   * `publish_file_id` Integer: represents the published file id on Steam.
 * `error_callback` Function(err)
@@ -131,3 +131,14 @@ Publish `file_name` workshop item on Steam. The files `file_name` and `image_nam
 
 An empty String of `image_name` means no image for the workshp item. 
 
+###Greenworks.updatePublishedWorkshopFile(published_file_id, file_name, image_name, title, description, success_callback, [error_callback])
+
+* `published_file_id` Integer
+* `file_name` String
+* `image_name` String
+* `title` String
+* `description` String
+* `success_callback` Function()
+* `error_callback` Function(err)
+
+An empty String of `file_name`/`image_name`/`title`/`description` means no update of that field.
