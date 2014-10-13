@@ -142,3 +142,16 @@ An empty String of `image_name` means no image for the workshp item.
 * `error_callback` Function(err)
 
 An empty String of `file_name`/`image_name`/`title`/`description` means no update of that field.
+
+###Greenworks.ugcPublish(file_path, title, description, image_path, success_callback, [error_callback], [progress_callback])
+
+* `file_path` String
+* `title` String
+* `description` String
+* `image_path` String
+* `success_callback` Function()
+* `error_callback` Function(err)
+* `progress_callback` Function(progress_msg)
+   * `progress_msg` String: current process during publish period: `Completed on saving files to Steam Cloud`, `Completed on sharing files`.
+
+Publishes user generated content(ugc) to Steam workshop.
