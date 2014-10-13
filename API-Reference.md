@@ -149,9 +149,24 @@ An empty String of `file_name`/`image_name`/`title`/`description` means no updat
 * `title` String
 * `description` String
 * `image_path` String
-* `success_callback` Function()
+* `success_callback` Function(published_file_id)
+   * `published_file_id` String
 * `error_callback` Function(err)
 * `progress_callback` Function(progress_msg)
    * `progress_msg` String: current process during publish period: `Completed on saving files to Steam Cloud`, `Completed on sharing files`.
 
 Publishes user generated content(ugc) to Steam workshop.
+
+###Greenworks.ugcPublishUpdate(published_file_id, file_path, title, description, image_path, success_callback, [error_callback], [progress_callback])
+
+* `published_file_id` Integer
+* `file_path` String
+* `title` String
+* `description` String
+* `image_path` String
+* `success_callback` Function()
+* `error_callback` Function(err)
+* `progress_callback` Function(progress_msg)
+   * `progress_msg` String: current process during publish-update period: `Completed on saving files to Steam Cloud`, `Completed on sharing files`.
+
+Updates published ugc.
