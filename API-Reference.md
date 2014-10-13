@@ -45,16 +45,16 @@ Returns an 'Object' represents extensive information of the current Steam user.
     * gameServerPersistent `Boolean`: whether is a persistent game server account
     * lobby `Boolean`: whether is a lobby(chat) account
 
-###Greenworks.saveTextFoFile(file_name, file_content, success_callback, [error_callback])
+###Greenworks.saveTextFoFile(file_path, file_content, success_callback, [error_callback])
 
-* `file_name` String
+* `file_path` String
 * `file_content` String
 * `success_callback` Function()
 * `error_callback` Function(err)
 
-###Greenworks.readTextFromFile(file_name, success_callback, [error_callback])
+###Greenworks.readTextFromFile(file_path, success_callback, [error_callback])
 
-* `file_name` String
+* `file_path` String
 * `success_callback` Function(file_content)
   * `file_content` String: represents the content of `file_name` file.
 * `error_callback` Function(err)
@@ -110,38 +110,38 @@ Not implement yet.
   * `num_of_players` Integer: the current number of players on Steam.
 * `error_callback` Function(err)
 
-###Greenworks.fileShare(file_name, success_callback, [error_callback])
+###Greenworks.fileShare(file_path, success_callback, [error_callback])
 
-* `file_name` String
+* `file_path` String
 * `success_calback` Function(file_handle)
   * `file_handle` Integer: The handle that can be shared with users and features
 * `error_callback` Function(err)
 
-###Greenworks.publishWorkshopFile(file_name, image_name, title, description, success_callback, [error_callback])
+###Greenworks.publishWorkshopFile(file_path, image_path, title, description, success_callback, [error_callback])
 
-* `file_name` String
-* `image_name` String
+* `file_path` String
+* `image_path` String
 * `title` String
 * `description` String
 * `success_callback` Function(publish_file_id)
   * `publish_file_id` Integer: represents the published file id on Steam.
 * `error_callback` Function(err)
 
-Publish `file_name` workshop item on Steam. The files `file_name` and `image_name` need to be on Steam Cloud(Using `writeTextToFile` or `saveFilesToCloud` API) and get shared(Using `Greenworks.fileShare`) first.
+Publish `file_path` workshop item on Steam. The files `file_path` and `image_path` need to be on Steam Cloud(Using `writeTextToFile` or `saveFilesToCloud` API) and get shared(Using `Greenworks.fileShare`) first.
 
-An empty String of `image_name` means no image for the workshp item. 
+An empty String of `image_path` means no image for the workshp item. 
 
-###Greenworks.updatePublishedWorkshopFile(published_file_id, file_name, image_name, title, description, success_callback, [error_callback])
+###Greenworks.updatePublishedWorkshopFile(published_file_id, file_path, image_path, title, description, success_callback, [error_callback])
 
 * `published_file_id` Integer
-* `file_name` String
-* `image_name` String
+* `file_path` String
+* `image_path` String
 * `title` String
 * `description` String
 * `success_callback` Function()
 * `error_callback` Function(err)
 
-An empty String of `file_name`/`image_name`/`title`/`description` means no update of that field.
+An empty String of `file_path`/`image_path`/`title`/`description` means no update of that field.
 
 ###Greenworks.ugcPublish(file_path, title, description, image_path, success_callback, [error_callback], [progress_callback])
 
