@@ -2,7 +2,7 @@
 
 ### greenworks.UGCMatchingType
 
-This object is the same as enum `EUGCMatchingUGCType` in Steam SDK, representing Mathcing UGC types for queries.
+Represents Steam SDK `EUGCMatchingUGCType`, matching UGC types for queries.
 
 * `Items`
 * `ItemsMtx`
@@ -19,7 +19,7 @@ This object is the same as enum `EUGCMatchingUGCType` in Steam SDK, representing
 
 ### greenworks.UGCQueryType
 
-This object is the same as enum `EUGCQuery` in Steam SDK, represents combination of sorting and filtering for queries across all UGC.
+Represents Steam SDK `EUGCQuery`, combination of sorting and filtering for queries across all UGC.
 
 * `RankedByVote`
 * `RankedByPublicationDate`
@@ -36,7 +36,7 @@ This object is the same as enum `EUGCQuery` in Steam SDK, represents combination
 
 ### SteamUGCDetails
 
-The object represents Steam SDK `SteamUGCDetails_t`(return by `greenworks.ugcGetItems`), details for a single published file/UGC
+Represents Steam SDK `SteamUGCDetails_t`(return by `greenworks.ugcGetItems`), details for a single published file/UGC
 
 * `acceptForUse` Boolean: Whether is flaged as accepted in Steam workshop.
 * `banned` Boolean: Whether is banned
@@ -68,6 +68,34 @@ The object represents Steam SDK `SteamUGCDetails_t`(return by `greenworks.ugcGet
 * `timeUpdated` Integer: Time when the file is last updated.
 * `votesDown` Integer: Number of votes down
 * `votesUp` Integer: Number of votes up
+
+### greenworks.UserUGCList
+
+Represents Steam SDK `EUserUGCList`, different lists of published UGC for a user.
+
+* `Published`
+* `VotedOn`
+* `VotedUp`
+* `VotedDown`
+* `WillVoteLater`
+* `Favorited`
+* `Subscribed`
+* `UsedOrPlayer`
+* `Followed`
+
+### greenworks.UserUGCListSortOrder
+
+Represents Steam SDK `EUserUGCListSortOrder`, sort order for user published UGC lists
+
+* `CreationOrderDesc`
+* `CreationOrderAsc`
+* `TitleAsc`
+* `LastUpdatedDesc`
+* `SubscriptionDateDesc`
+* `VoteScoreDesc`
+* `ForModeration`
+
+
 
 ##APIs
 
@@ -136,6 +164,16 @@ Updates published ugc.
 
 * `ugc_matching_type` greenworks.UGCMatchingType
 * `ugc_query_type` greenworks.UGCQueryType
+* `success_callback` Function(nums_of_item, items)
+  * `nums_of_item` Integer
+  * `items` Array of `SteamUGCDetails` Object
+* `error_callback` Function(err)
+
+### greenworks.ugcGetUserItems(ugc_matching_type, ugc_list_sort_order, ugc_list, success_callback, [error_callback])
+
+* `ugc_matching_type` greenworks.UGCMatchingType
+* `ugc_list_sort_order` greenworks.UGCListSortOrder
+* `ugc_list` greenworks.UserUGCListSortOrder
 * `success_callback` Function(nums_of_item, items)
   * `nums_of_item` Integer
   * `items` Array of `SteamUGCDetails` Object
