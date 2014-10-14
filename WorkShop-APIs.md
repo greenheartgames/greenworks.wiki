@@ -50,7 +50,7 @@ Represents Steam SDK `SteamUGCDetails_t`(return by `greenworks.ugcGetItems`), de
   * `1`: FriendsOnly
   * `2`: Private
 * `score` Double: Calculated score
-* `file` String: Represents uint64
+* `file` String: Represents uint64, file handle
 * `fileName` String: Cloud file name of the primary file
 * `fileSize` Integer: Size of the primary file
 * `previewFile` String: Represents uint64, handle of preview file
@@ -96,14 +96,13 @@ Represents Steam SDK `EUserUGCListSortOrder`, sort order for user published UGC 
 * `ForModeration`
 
 
-
 ##APIs
 
 ### greenworks.fileShare(file_path, success_callback, [error_callback])
 
 * `file_path` String
 * `success_calback` Function(file_handle)
-  * `file_handle` Integer: The handle that can be shared with users and features
+  * `file_handle` String: Represents uint64, the file handle that can be shared with users and features
 * `error_callback` Function(err)
 
 ### greenworks.publishWorkshopFile(file_path, image_path, title, description, success_callback, [error_callback])
@@ -112,17 +111,17 @@ Represents Steam SDK `EUserUGCListSortOrder`, sort order for user published UGC 
 * `image_path` String
 * `title` String
 * `description` String
-* `success_callback` Function(publish_file_id)
-  * `publish_file_id` Integer: represents the published file id on Steam.
+* `success_callback` Function(publish_file_handle)
+  * `publish_file_handle` String: Represents uint64, the published file handle
 * `error_callback` Function(err)
 
 Publish `file_path` workshop item on Steam. The files `file_path` and `image_path` need to be existed on Steam Cloud(Using `writeTextToFile` or `saveFilesToCloud` API) and get shared(Using `Greenworks.fileShare`) first.
 
 An empty String of `image_path` means no image for the workshp item. 
 
-### greenworks.updatePublishedWorkshopFile(published_file_id, file_path, image_path, title, description, success_callback, [error_callback])
+### greenworks.updatePublishedWorkshopFile(published_file_handle, file_path, image_path, title, description, success_callback, [error_callback])
 
-* `published_file_id` String: Represents Uint64
+* `published_file_handle` String: Represents uint64, the published file handle.
 * `file_path` String
 * `image_path` String
 * `title` String
@@ -138,17 +137,17 @@ An empty String of `file_path`/`image_path`/`title`/`description` means no updat
 * `title` String
 * `description` String
 * `image_path` String
-* `success_callback` Function(published_file_id)
-   * `published_file_id` String: Represent uint64
+* `success_callback` Function(published_file_handle)
+   * `published_file_handle` String: Represents uint64, the published file handle
 * `error_callback` Function(err)
 * `progress_callback` Function(progress_msg)
    * `progress_msg` String: current process during publish period: `Completed on saving files to Steam Cloud`, `Completed on sharing files`.
 
 Publishes user generated content(ugc) to Steam workshop.
 
-### greenworks.ugcPublishUpdate(published_file_id, file_path, title, description, image_path, success_callback, [error_callback], [progress_callback])
+### greenworks.ugcPublishUpdate(published_file_handle, file_path, title, description, image_path, success_callback, [error_callback], [progress_callback])
 
-* `published_file_id` String: Represents uint64
+* `published_file_handle` String: Represents uint64, the published file handle
 * `file_path` String
 * `title` String
 * `description` String
@@ -177,4 +176,11 @@ Updates published ugc.
 * `success_callback` Function(nums_of_item, items)
   * `nums_of_item` Integer
   * `items` Array of `SteamUGCDetails` Object
+* `error_callback` Function(err)
+
+### greenworks.ugcDownloadItem(download_file_handle, download_dir, success_callback, [error_callback])
+
+* `download_file_handle` String: Represents uint64, the download file handle
+* `download_dir` String: The file path saving the download file on local machine
+* `success_callback` Function()
 * `error_callback` Function(err)
