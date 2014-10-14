@@ -13,5 +13,5 @@ if (greenworks.initAPI()) {
 `greenworks` provides the following APIs:
 
 * [[Steam Info APIs]]: such as initAPI, activateAchievement.
-* [[Cloud APIs]]: such as saveTextToFile, readTextToFile.
+* [[Cloud APIs]]: such as saveTextToFile, readTextFromFile.
 * [[Workshop APIs]]: such as ugcPublish, ugcPublished, fileShare.
