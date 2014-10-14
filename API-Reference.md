@@ -170,3 +170,39 @@ Publishes user generated content(ugc) to Steam workshop.
    * `progress_msg` String: current process during publish-update period: `Completed on saving files to Steam Cloud`, `Completed on sharing files`.
 
 Updates published ugc.
+
+###Greenworks.ugcGetItems(ugc_matching_type, ugc_query_type, success_callback, [error_callback])
+
+* `ugc_matching_type` greenworks.UGCMatchingType
+* `ugc_query_type` greenworks.UGCQueryType
+* `success_callback` Function(nums_of_item, items)
+  * `nums_of_item` Integer
+  * `items` Array of `SteamUGCDetails` Object
+    * `acceptForUse` Boolean
+    * `banned` Boolean
+    * `tagsTruncated` Boolean
+    * `fileType` Integer
+    * `result` Integer 
+    * `visibility` Integer
+    * `score` Double
+    * `file` Integer
+    * `fileName` String
+    * `fileSize` Integer
+    * `previewFile` Integer
+    * `previewFileSize` Integer
+    * `steamIDOwner` Integer
+    * `consumerAppID` Integer
+    * `creatorAppID` Integer
+    * `publishedFileId` Integer
+    * `title` String
+    * `description` String
+    * `URL` String
+    * `tags` String
+    * `timeAddedToUserList` Integer 
+    * `timeCreated` Integer
+    * `timeUpdated` Integer
+    * `votesDown` Integer
+    * `votesUp` Integer
+
+* `error_callback` Function(err)
+
