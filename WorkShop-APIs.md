@@ -171,7 +171,7 @@ Updates published ugc.
 ### greenworks.ugcGetUserItems(ugc_matching_type, ugc_list_sort_order, ugc_list, success_callback, [error_callback])
 
 * `ugc_matching_type` greenworks.UGCMatchingType
-* `ugc_list_sort_order` greenworks.UGCListSortOrder
+* `ugc_list_sort_order` greenworks.UserUGCListSortOrder
 * `ugc_list` greenworks.UserUGCListSortOrder
 * `success_callback` Function(nums_of_item, items)
   * `nums_of_item` Integer
