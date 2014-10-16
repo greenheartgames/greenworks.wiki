@@ -198,3 +198,9 @@ This API will download/synchronize user's workitems(`UserUGCList.Subscribed`, `U
 * `published_file_handle` String: Represent uint64, the file handle of unsubscribed published workshp item(SteamUGCDetails.publishedFileId).
 * `success_callback` Function()
 * `error_callback` Function(err)
+
+### greenworks.ugcShowOverlay([published_file_id])
+
+* `workshp_item_id` String: Represent uint64, the id of published file.
+
+Shows the Steam overlay pointed to Steam's workshop page or to the specified workshop item.
