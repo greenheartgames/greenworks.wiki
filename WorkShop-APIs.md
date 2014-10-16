@@ -201,6 +201,6 @@ This API will download/synchronize user's workitems(`UserUGCList.Subscribed`, `U
 
 ### greenworks.ugcShowOverlay([published_file_id])
 
-* `workshp_item_id` String: Represent uint64, the id of published file.
+* `published_file_id` String: Represent uint64, the id of published file.
 
 Shows the Steam overlay pointed to Steam's workshop page or to the specified workshop item.
