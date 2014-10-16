@@ -184,3 +184,17 @@ Updates published ugc.
 * `download_dir` String: The file path saving the download file on local machine
 * `success_callback` Function()
 * `error_callback` Function(err)
+
+### greenworks.ugcSynchronizeItems(sync_dir, success_callback, [error_callback])
+
+* `sync_dir` String: The directory to download the sync workshop item.
+* `success_callback` Function()
+* `error_callback` Function(err)
+
+This API will download/synchronize user's workitems(`UserUGCList.Subscribed`, `UserMatchingType.Items`) to the local `sync_dir`. 
+
+### greenworks.ugcUnsubscribe(published_file_handle, success_callback, [error_callback])
+
+* `published_file_handle` String: Represent uint64, the file handle of unsubscribed published workshp item(SteamUGCDetails.publishedFileId).
+* `success_callback` Function()
+* `error_callback` Function(err)
