@@ -186,7 +186,8 @@ Updates published ugc.
 ### greenworks.ugcSynchronizeItems(sync_dir, success_callback, [error_callback])
 
 * `sync_dir` String: The directory to download the sync workshop item.
-* `success_callback` Function()
+* `success_callback` Function(items)
+  * `items` Array of `SteamUGCDetails` Object
 * `error_callback` Function(err)
 
 This API will download/synchronize user's workitems(`UserUGCList.Subscribed`, `UserMatchingType.Items`) to the local `sync_dir`. 
