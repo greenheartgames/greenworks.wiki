@@ -163,8 +163,7 @@ Updates published ugc.
 
 * `ugc_matching_type` greenworks.UGCMatchingType
 * `ugc_query_type` greenworks.UGCQueryType
-* `success_callback` Function(nums_of_item, items)
-  * `nums_of_item` Integer
+* `success_callback` Function(items)
   * `items` Array of `SteamUGCDetails` Object
 * `error_callback` Function(err)
 
@@ -173,8 +172,7 @@ Updates published ugc.
 * `ugc_matching_type` greenworks.UGCMatchingType
 * `ugc_list_sort_order` greenworks.UserUGCListSortOrder
 * `ugc_list` greenworks.UserUGCListSortOrder
-* `success_callback` Function(nums_of_item, items)
-  * `nums_of_item` Integer
+* `success_callback` Function(items)
   * `items` Array of `SteamUGCDetails` Object
 * `error_callback` Function(err)
 
