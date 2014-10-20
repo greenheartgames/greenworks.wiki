@@ -4,7 +4,7 @@
 
 Returns a `Boolean` whether Steam APIs were successfully initialized or not.
 
-Note: You need to launch and log in the Steam Client, and put `steam_appid.txt` under your app directory.
+Note: When testing this, you need to launch and log in the Steam Client, and put `steam_appid.txt` under your app directory.
 
 ### greenworks.getSteamId()
 
