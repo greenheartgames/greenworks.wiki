@@ -5,19 +5,22 @@
 
 Moves `source_dir` to `target_dir`.
 
-###greenworks.Utils.createArchive(zip_file_path, source_dir, success_callback, [error_callback])
+###greenworks.Utils.createArchive(zip_file_path, source_dir, password, int compress_level, success_callback, [error_callback])
 
 * `zip_file_path` String
 * `source_dir` String
+* `password` String: Empty represents no password
+* `compress_level` Integer: Compress factor 0-9, store only - best compressed.
 * `success_callback` Function()
 * `error_callback` Function(err)
 
 Creates a zip archive of `source_dir`.
 
-###greenworks.Utils.extractArchive(zip_file_path, extract_dir, success_callback, [error_callback])
+###greenworks.Utils.extractArchive(zip_file_path, extract_dir, password, success_callback, [error_callback])
 
 * `zip_file_path` String
 * `extract_dir` String
+* `password` String: Empty represents no password
 * `success_callback` Function()
 * `error_callback` Function(err)
 
