@@ -171,7 +171,7 @@ Updates published ugc.
 
 * `ugc_matching_type` greenworks.UGCMatchingType
 * `ugc_list_sort_order` greenworks.UserUGCListSortOrder
-* `ugc_list` greenworks.UserUGCListSortOrder
+* `ugc_list` greenworks.UserUGCList
 * `success_callback` Function(items)
   * `items` Array of `SteamUGCDetails` Object
 * `error_callback` Function(err)
