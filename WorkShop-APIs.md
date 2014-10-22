@@ -187,10 +187,12 @@ Updates published ugc.
 
 * `sync_dir` String: The directory to download the sync workshop item.
 * `success_callback` Function(items)
-  * `items` Array of `SteamUGCDetails` Object
+  * `items` Array of Object
+     * `SteamUGCDetails`
+     * `isUpdated` Boolean: Whether the item is updated in this function call
 * `error_callback` Function(err)
 
-This API will download/synchronize user's workitems(`UserUGCList.Subscribed`, `UserMatchingType.Items`) to the local `sync_dir`. 
+This API will download/synchronize user's workitems(`UserUGCList.Subscribed`, `UserMatchingType.Items`) to the local `sync_dir`.(Only updated if the last updated time of the item is different with Steam Cloud or the workitem isn't existed in local)
 
 ### greenworks.ugcUnsubscribe(published_file_handle, success_callback, [error_callback])
 
