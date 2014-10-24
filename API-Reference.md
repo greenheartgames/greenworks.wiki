@@ -1,7 +1,7 @@
 The `greenworks` module gives you ability to access Steam APIs, a simple example:
 
 ```
-var greenworks = require('./lib/greenworks');
+var greenworks = require('./greenworks');
 
 if (greenworks.initAPI()) {
   console.log('Steam API has been initalized.');
