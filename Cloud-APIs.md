@@ -1,21 +1,21 @@
 ##APIs
-### greenworks.saveTextFoFile(file_path, file_content, success_callback, [error_callback])
+### greenworks.saveTextFoFile(file_name, file_content, success_callback, [error_callback])
 
-* `file_path` String
+* `file_name` String
 * `file_content` String
 * `success_callback` Function()
 * `error_callback` Function(err)
 
-### greenworks.readTextFromFile(file_path, success_callback, [error_callback])
+### greenworks.readTextFromFile(file_name, success_callback, [error_callback])
 
-* `file_path` String
+* `file_name` String
 * `success_callback` Function(file_content)
   * `file_content` String: represents the content of `file_name` file.
 * `error_callback` Function(err)
 
 ### greenworks.saveFilesToCloud(files_path, success_callback, [error_callback])
 
-* `files_path` Array of String 
+* `files_path` Array of String: The files' path on local machine. 
 * `success_callback` Function()
 * `error_callback` Function(err)
 
