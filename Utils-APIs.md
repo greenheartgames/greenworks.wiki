@@ -1,7 +1,9 @@
-###greenworks.Utils.move(source_dir, target_dir)
+###greenworks.Utils.move(source_dir, target_dir, [success_callback], [error_callback])
 
 * `source_dir` String
 * `target_dir` String
+* `success_callback` Function()
+* `error_callback` Function(err)
 
 Moves `source_dir` to `target_dir`.
 
