@@ -17,3 +17,9 @@ A business simulation game where you replay the history of game development. <a 
 [A Wizard's Lizard](http://www.wizardslizard.com/) is an action RPG with rogue-like (lite?) influences. As Raga,  a wizard's familiar and sword-wielding lizard, it's up to you save your master and the townsfolk of Amberfall from the clutches of Death. Built using [node-webkit](https://github.com/rogerwang/node-webkit) and using [greenworks](https://github.com/greenheartgames/greenworks) for the [Steam version](http://store.steampowered.com/app/280040/).
 
 ![A Wizard's Lizard](http://www.wizardslizard.com/media/images/screenshots/1.jpg)
+
+### QbQbQb
+
+[QbQbQb](http://qbqbqb.rezoner.net) is an atmospheric arcade game full of discreet details an intensive music. CO-OP or single player arcade designed to satisfy both hardcore and casual players. 
+
+![QbQbQb](http://i.imgur.com/ghWqClA.png) 
