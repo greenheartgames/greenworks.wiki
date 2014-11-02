@@ -20,6 +20,6 @@ A business simulation game where you replay the history of game development. <a 
 
 ### QbQbQb
 
-[QbQbQb](http://qbqbqb.rezoner.net) is an atmospheric arcade game full of discreet details an intensive music. CO-OP or single player arcade designed to satisfy both hardcore and casual players. 
+[QbQbQb](http://qbqbqb.rezoner.net) is an atmospheric arcade game full of discreet details and intensive music. CO-OP or single player arcade designed to satisfy both hardcore and casual players. 
 
 ![QbQbQb](http://i.imgur.com/ghWqClA.png) 
