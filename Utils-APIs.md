@@ -7,7 +7,7 @@
 
 Moves `source_dir` to `target_dir`.
 
-###greenworks.Utils.createArchive(zip_file_path, source_dir, password, int compress_level, success_callback, [error_callback])
+###greenworks.Utils.createArchive(zip_file_path, source_dir, password, compress_level, success_callback, [error_callback])
 
 * `zip_file_path` String
 * `source_dir` String
