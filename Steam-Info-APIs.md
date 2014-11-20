@@ -58,3 +58,13 @@ Not implement yet.
 * `success_callback` Function(num_of_players)
   * `num_of_players` Integer: the current number of players on Steam.
 * `error_callback` Function(err)
+
+### greenworks.activateGameOverlay(option)
+
+* `option` String: valid options are `Friends`, `Community`, `Players`, `Settings`, `OfficialGameGroup`, `Stats` and `Achievements`.
+
+Activate the game overlay with the `option` dialog opens.
+
+### greenworks.isGameOverlayEnabled()
+
+Reture `Boolean` indicates whether Steam overlay is enabled/disabled.
