@@ -21,3 +21,33 @@ You need to do one of the following things to access all Steam features:
 3. Complete a microtransaction 
 
 For more details, please refer to [Steam support](https://support.steampowered.com/kb_article.php?ref=3330-IAGK-7663).
+
+
+### Steam Overlay is unresponsive / frozen ###
+
+In order for the Steam Overlay (activated by "Shift + Tab" by default) to work properly, you need to have your Node-Webkit draw every frame. Normally, the browser won't redraw every frame when it's idle.
+
+One possible solution to this would be, to insert a small 1x1 pixel canvas element, which you update in every frame. Example:
+
+```html
+<html>
+<head>
+<script>
+    function forceRefresh() {
+        var canvas = document.getElementById("forceRefreshCanvas");
+        var ctx = canvas.getContext("2d");
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        window.requestAnimationFrame(forceRefresh);
+    }
+</script>
+<body onload="forceRefresh();">
+    <canvas id="forceRefreshCanvas" width="1" height="1"></canvas>
+</body>
+</html>
+```
+
+Now Node-Webkit will redraw every frame at the current refresh rate (in most cases 60 fps).
+
+If this doesn't seem to work, try adding the chromium flag "--in-process-gpu" to your package.json as well.
+
+Feel free to update this Wiki if you find a better solution.
