@@ -1,5 +1,5 @@
 ##APIs
-### greenworks.saveTextFoFile(file_name, file_content, success_callback, [error_callback])
+### greenworks.saveTextToFile(file_name, file_content, success_callback, [error_callback])
 
 * `file_name` String
 * `file_content` String
