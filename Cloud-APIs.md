@@ -27,7 +27,7 @@ Returns a `Boolean` indicates whether cloud is enabled in general for the curren
 
 ### greenworks.isCloudEnabled()
 
-Returns a `Boolean` indicates whether cloud is enabled for the current app. This might return `true` independently of `greenworks.isCloudEnabledForUser()`.
+Returns a `Boolean` indicates whether cloud is enabled for the current app. This might return `true` independently of `greenworks.isCloudEnabledForUser()`. Keep in mind that the general account setting has priority over the app specific setting. So you might want to check `isCloudEnabledForUser()` first.
 
 ### greenworks.enableCloud(flag)
 
