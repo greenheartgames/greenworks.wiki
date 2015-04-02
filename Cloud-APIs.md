@@ -21,15 +21,19 @@
 
 Writes mutilple local files to Steam Cloud. 
 
+### greenworks.isCloudEnabledForUser()
+
+Returns a `Boolean` indicates whether cloud is enabled in general for the current Steam account.
+
 ### greenworks.isCloudEnabled()
 
-Returns a `Boolean` indicates whether cloud is enabled for the current app.
+Returns a `Boolean` indicates whether cloud is enabled for the current app. This might return `true` independently of `greenworks.isCloudEnabledForUser()`.
 
 ### greenworks.enableCloud(flag)
 
 * `flag` Boolean
 
-Enables/Disables the cloud feature for the current app.
+Enables/Disables the cloud feature for the current app. Keep in mind that your app won't sync anything to the user's cloud if he disabled it at top level (see `greenworks.isCloudEnabledForUser()`).
 
 ### greenworks.getCloudQuota(success_callback, [error_callback])
 
