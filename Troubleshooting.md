@@ -46,8 +46,21 @@ One possible solution to this would be, to insert a small 1x1 pixel canvas eleme
 </html>
 ```
 
-Now Node-Webkit will redraw every frame at the current refresh rate (in most cases 60 fps).
+Now Node-Webkit will redraw every frame at the current refresh rate (in most cases 60 fps). This hack might not be necessary for game using WebGL because a canvas is probably already refreshed every frame for rendering.
 
 If this doesn't seem to work, try adding the chromium flag "--in-process-gpu" to your package.json as well.
+
+If the overlay appears strange, like other background windows are mixing with it try to remove the transparent flag in windows property of package json.
+
+```
+  "window": {
+    "toolbar": false,
+    "fullscreen": true,
+    "frame": false,
+    //"transparent": true, // now should work correctly
+    "no-edit-menu" : true
+  },
+```
+
 
 Feel free to update this Wiki if you find a better solution.
