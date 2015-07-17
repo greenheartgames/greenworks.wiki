@@ -62,5 +62,14 @@ If the overlay appears strange, like other background windows are mixing with it
   },
 ```
 
+__Note__: 
+
+From the Steam [game_overlay document](https://partner.steamgames.com/documentation/game_overlay):
+
+> The game doesn't need to do anything to have the overlay work, it automatically hooks in for any game launched via Steam.
+> Why isn't the Steam overlay showing up in my app?
+See requirements. If you do meet the requirements and it's still not showing up, make sure you're launching the app from the Steam client.
+
+You need to launch the game via Steam Client Application to enable the game overlay feature. 
 
 Feel free to update this Wiki if you find a better solution.
