@@ -10,6 +10,10 @@ Your steam client should be running (or you can copy the steamclient dynamic lib
 
 Steam can't determine for which steam application you are trying to initialise the API. Either launch the game from Steam, or put the file `steam_appid.txt` containing the correct appID in your app folder. steam_appid.txt should contain just your application id, nothing else.
 
+### initAPI() returns false.
+
+If initAPI is returning false, even when the above are correct, one possibility is that the steam client is with administration privileges, but the app is not. Try running the app as administrator (right click, and 'run as administrator') 
+
 
 ### PublishWorkShopFile API returns `k_EResultInsufficientPrivilege`
 
