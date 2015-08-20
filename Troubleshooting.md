@@ -12,7 +12,7 @@ Steam can't determine for which steam application you are trying to initialise t
 
 ### initAPI() returns false.
 
-If initAPI is returning false, even when the above are correct, one possibility is that the steam client is with administration privileges, but the app is not. Try running the app as administrator (right click, and 'run as administrator') 
+If initAPI is returning false, even when the above are correct, one possibility is that the steam client is running with administrator privileges, but the app is not. Try running the app as administrator (right click, and 'run as administrator') 
 
 
 ### PublishWorkShopFile API returns `k_EResultInsufficientPrivilege`
