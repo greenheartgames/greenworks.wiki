@@ -6,6 +6,12 @@
 
 The hex encoded `ticket` value can be used directly for the Web API `ISteamUserAuth/AuthenticateUserTicket` to securely obtain an authenticated Steam ID from your game server. The `handle` is needed to invalidate the ticket after if it has not been used.
 
+### greenworks.cancelAuthTicket(ticket_handle)
+
+* `ticket_handle` Integer: The `handle` value returned from the ticket.
+
+This will invalidate a requested session ticket.
+
 ### greenworks.getEncryptedAppTicket(user_data, success_callback, [error_callback])
 * `user_data` String: Arbitrary data that will be encrypted into the ticket. This will be utf-8 encoded when stored in the ticket. 
 * `success_callback` Function(ticket)
