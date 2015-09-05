@@ -16,3 +16,4 @@ if (greenworks.initAPI()) {
 * [[Cloud APIs]]: such as saveTextToFile, readTextFromFile.
 * [[Workshop APIs]]: such as ugcPublish, ugcPublished, fileShare.
 * [[Utils APIs]]: such as createArchive, extractArchive, move.
+* [[Steam Authentication APIs]]: such as getAuthSessionTicket, cancelAuthTicket, getEncryptedAppTicket.
