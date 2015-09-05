@@ -91,3 +91,9 @@ Activate the game overlay with the `option` dialog opens.
 ### greenworks.isGameOverlayEnabled()
 
 Reture `Boolean` indicates whether Steam overlay is enabled/disabled.
+
+### greenworks.activateGameOverlayToWebPage(url)
+
+* `url` String: a full url, e.g. http://www.steamgames.com.
+
+Open a specified url in steam game overlay.
