@@ -12,16 +12,16 @@ function log(msg) {
   console.log(msg);
 }
 
-greenworks.on('game-overlay-activated', function(is_activue) {
+greenworks.on('game-overlay-activated', function(is_active) {
   if (is_active)
     log('game overlay is activated');
   else
-    log('game overlay is deactived');
+    log('game overlay is deactivated');
 });
 
-greenworks.on('steam-severs-connected', function() { log('connected')});
-greenworks.on('steam-severs-disconnected', function() { log('disconnected')});
-greenworks.on('steam-sever-connect-failure', function() { log('connected failure')});
+greenworks.on('steam-servers-connected', function() { log('connected')});
+greenworks.on('steam-servers-disconnected', function() { log('disconnected')});
+greenworks.on('steam-server-connect-failure', function() { log('connected failure')});
 greenworks.on('steam-shutdown', function() { log('shutdown')});
 ```
 
