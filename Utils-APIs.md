@@ -27,8 +27,3 @@ Creates a zip archive of `source_dir`.
 * `error_callback` Function(err)
 
 Extracts the `zip_file_path` to the specified `extract_dir`.
-
-**Note**
-
-The createArchive/extractArchive APIs only work on node-webkit, and don't work on node module.
-The reason is C++ ABI compatiablity, greenworks is useing zlib v1.2.5 which is the same as node-webkit, while nodejs is using zlib v1.2.3. 
