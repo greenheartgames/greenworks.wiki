@@ -29,3 +29,9 @@ A business simulation game where you replay the history of game development. <a 
 [The Depths of Tolagal](http://the-depths-of-tolagal.com/) is an addictive roguelike dungeon crawler with an emphasis on tactical combat. Greenworks was used to support achievements in the [Steam version](http://store.steampowered.com/app/340600/) of the game.
 
 ![The Depths of Tolagal](http://the-depths-of-tolagal.com/media/ss3_Z3COE3u.png)
+
+### Goblins & Grottos
+
+[Goblins & Grottos](http://www.goblinsandgrottos.com/) is a stealth/puzzle pixel platformer with comic RPG elements, where you play as a goblin trying to escape from a team of greedy adventurers. The built-in map editor and sharing facilities are core to the game. Built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks) for the upcoming [Steam version](http://steamcommunity.com/sharedfiles/filedetails/comments/476428038).
+
+![Goblins & Grottos](http://i.imgur.com/lRYxE0B.gif)
