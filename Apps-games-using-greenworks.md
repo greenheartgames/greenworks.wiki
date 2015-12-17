@@ -35,3 +35,9 @@ A business simulation game where you replay the history of game development. <a 
 [Goblins & Grottos](http://www.goblinsandgrottos.com/) is a stealth/puzzle pixel platformer with comic RPG elements, where you play as a goblin trying to escape from a team of greedy adventurers. The built-in map editor and sharing facilities are core to the game. Built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks) for the [Steam version](http://store.steampowered.com/app/389190).
 
 ![Goblins & Grottos](http://i.imgur.com/lRYxE0B.gif)
+
+### The Settlers Online
+
+[The Settlers Online](http://www.thesettlersonline.com/)  is a browser game based on the famous The Settlers series. Players can seize territory and explore new lands in a gaming experience built for everyone to enjoy, from The Settlers newbies to old-school gamers. They need to build their city brick by brick and lead it to glorious prosperity. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/354640).
+
+![The Settlers Online](http://static2.cdn.ubi.com/forums/de/bluebyte/TSO_2014_01_MayorHouse_Residences.png)
