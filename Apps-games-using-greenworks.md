@@ -50,6 +50,6 @@ A business simulation game where you replay the history of game development. <a 
 
 ### Might & Magic Heroes Online
 
-[Might & Magic Heroes Online](www.heroes-online.com?pid=MMH_WW_30_0439_06_195_22_1215_00) is a free-to-play MMO strategy RPG in which players control powerful heroes and their armies as they battle throughout the fantasy world of Ashan. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/336520/).
+[Might & Magic Heroes Online](http://www.heroes-online.com?pid=MMH_WW_30_0439_06_195_22_1215_00) is a free-to-play MMO strategy RPG in which players control powerful heroes and their armies as they battle throughout the fantasy world of Ashan. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/336520/).
 
 ![Might & Magic Heroes Online](http://static2.cdn.ubi.com/forums/de/bluebyte/MMHO_150512_guild_province2.jpg)
