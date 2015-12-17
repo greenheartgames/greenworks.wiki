@@ -38,6 +38,18 @@ A business simulation game where you replay the history of game development. <a 
 
 ### The Settlers Online
 
-[The Settlers Online](http://www.thesettlersonline.com/)  is a browser game based on the famous The Settlers series. Players can seize territory and explore new lands in a gaming experience built for everyone to enjoy, from The Settlers newbies to old-school gamers. They need to build their city brick by brick and lead it to glorious prosperity. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/354640).
+[The Settlers Online](http://www.thesettlersonline.com?pid=TSO_WW_30_0439_06_195_22_1215_00)  is a browser game based on the famous The Settlers series. Players can seize territory and explore new lands in a gaming experience built for everyone to enjoy, from The Settlers newbies to old-school gamers. They need to build their city brick by brick and lead it to glorious prosperity. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/354640).
 
 ![The Settlers Online](http://static2.cdn.ubi.com/forums/de/bluebyte/TSO_2014_01_MayorHouse_Residences.png)
+
+### Anno Online
+
+[Anno Online](http://en.anno-online.com?pid=ANO_WW_30_0439_06_195_22_1215_00) is a free-to-play city-builder game that lets you develop from small suburbs to big magnificent metropolises in the medieval times. Based on the classical Anno series Anno Online gives players new opportunities to build thriving cities and establish great economies. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/336510).
+
+![Anno Online](http://static2.cdn.ubi.com/forums/de/bluebyte/AO_2015_LargeCity.png)
+
+### Might & Magic Heroes Online
+
+[Might & Magic Heroes Online](www.heroes-online.com?pid=MMH_WW_30_0439_06_195_22_1215_00) is a free-to-play MMO strategy RPG in which players control powerful heroes and their armies as they battle throughout the fantasy world of Ashan. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/336520/).
+
+![Might & Magic Heroes Online](http://static2.cdn.ubi.com/forums/de/bluebyte/MMHO_150512_guild_province2.jpg)
