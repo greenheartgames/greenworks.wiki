@@ -6,6 +6,12 @@ Returns a `Boolean` whether Steam APIs were successfully initialized or not.
 
 Note: When testing this, you need to launch and log in the Steam Client, and put `steam_appid.txt` under your app directory.
 
+### greenworks.restartAppIfNecessary(appId)
+
+Pass in your app ID. If your app was not launched via Steam, this will signal Steam to launch your app, and then cause your app to quit.
+
+There's not a moment to lose after you call `restartAppIfNecessary()`, but if it returns `true`, your app is being restarted.
+
 ### greenworks.getSteamId()
 
 Returns an 'Object' represents extensive information of the current Steam user.
@@ -97,3 +103,7 @@ Reture `Boolean` indicates whether Steam overlay is enabled/disabled.
 * `url` String: a full url, e.g. http://www.steamgames.com.
 
 Open a specified url in steam game overlay.
+
+### greenworks.isSubscribedApp(appId)
+
+Pass in an app ID; returns a `Boolean` indicating whether the user has purchased that app.
