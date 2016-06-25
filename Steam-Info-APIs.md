@@ -8,7 +8,9 @@ Note: When testing this, you need to launch and log in the Steam Client, and put
 
 ### greenworks.restartAppIfNecessary(appId)
 
-Pass in your app ID. If your app was not launched via Steam, this will signal Steam to launch your app, and then cause your app to quit.
+* `appId` Integer: The APP ID of your game
+
+If your app was not launched via Steam, this will signal Steam to launch your app, and then cause your app to quit.
 
 There's not a moment to lose after you call `restartAppIfNecessary()`, but if it returns `true`, your app is being restarted.
 
@@ -96,7 +98,7 @@ Activate the game overlay with the `option` dialog opens.
 
 ### greenworks.isGameOverlayEnabled()
 
-Reture `Boolean` indicates whether Steam overlay is enabled/disabled.
+Return `Boolean` indicates whether Steam overlay is enabled/disabled.
 
 ### greenworks.activateGameOverlayToWebPage(url)
 
@@ -106,4 +108,6 @@ Open a specified url in steam game overlay.
 
 ### greenworks.isSubscribedApp(appId)
 
-Pass in an app ID; returns a `Boolean` indicating whether the user has purchased that app.
+* `appId` Integer: The APP ID of your game
+
+Returns a `Boolean` indicates whether the user has purchased that app.
