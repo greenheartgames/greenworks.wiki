@@ -58,4 +58,4 @@ A business simulation game where you replay the history of game development. <a 
 
 [Shonen Idle Z](http://shonenidlez.com/) is a free-to-play idle game inspired in classic manga. It´s a single game made in HTML5 as a web game originaly but then was built using [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks) to be a desktop executable ready to be played in [Steam](http://store.steampowered.com/app/492800/).
 
-![Shonen Idle Z](http://imgur.com/LrYNtv8)
+![Shonen Idle Z](http://imgur.com/LrYNtv8.gif)
