@@ -1,3 +1,5 @@
+**NOTE: The content in this wiki is avaiable to v0.5.3 and earilier versions. For official documentation on v0.6.0 or later, see [docs](https://github.com/greenheartgames/greenworks/tree/master/docs).**
+
 The `greenworks` module gives you ability to access Steam APIs, a simple example:
 
 ```
