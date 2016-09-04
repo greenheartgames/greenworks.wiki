@@ -62,6 +62,6 @@ A business simulation game where you replay the history of game development. <a 
 
 ### The Curious Expedition
 
-[The Curious Expedition](http://curious-expedition.com) is a roguelike expedition simulation set in the late 19th century. Together with famous historical personalities, players will venture on unprecedented expeditions to regions never explored before for fame, science and treasures. They will put on their pith helmets and khakis and make their way through a lush, procedurally generated world full of wonder and mystery. Its the first game by [Maschinen-Mensch](http://maschinen-mensch.com). The game was developed in CoffeeScript and using a custom Canvas-based engine. NW.js and Greenworks were used to package the game on Steam.
+[The Curious Expedition](http://curious-expedition.com) is a roguelike expedition simulation set in the late 19th century. Together with famous historical personalities, players will venture on unprecedented expeditions to regions never explored before for fame, science and treasures. They will put on their pith helmets and khakis and make their way through a lush, procedurally generated world full of wonder and mystery. Its the first game by [Maschinen-Mensch](http://maschinen-mensch.com). The game was developed in CoffeeScript and using a custom Canvas-based engine. NW.js and Greenworks were used to package the game for our [Steam version](http://store.steampowered.com/app/358130/).
 
 ![The Curious Expedition](http://imgur.com/v7NPYWh.gif)
