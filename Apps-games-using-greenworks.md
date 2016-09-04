@@ -65,3 +65,9 @@ A business simulation game where you replay the history of game development. <a 
 [The Curious Expedition](http://curious-expedition.com) is a roguelike expedition simulation set in the late 19th century. Together with famous historical personalities, players will venture on unprecedented expeditions to regions never explored before for fame, science and treasures. They will put on their pith helmets and khakis and make their way through a lush, procedurally generated world full of wonder and mystery. Its the first game by [Maschinen-Mensch](http://maschinen-mensch.com). The game was developed in CoffeeScript and using a custom Canvas-based engine. NW.js and Greenworks were used to package the game for our [Steam version](http://store.steampowered.com/app/358130/).
 
 ![The Curious Expedition](http://imgur.com/v7NPYWh.gif)
+
+### Wayward
+
+[Wayward](http://www.waywardgame.com/) is a turn-based, top-down, wilderness survival roguelike. In Wayward, there is a large focus on simulation, survival and openness. There are no classes; there are no levels. Progression of your character depends on individual skill and stat gains by your interactions with items or objects in the world. You are free to play and explore the game in any fashion you wish. It uses a custom WebGL-based engine written in [TypeScript](https://github.com/Microsoft/TypeScript), along with a customized version of [greenworks](https://github.com/greenheartgames/greenworks) and deployed via [Electron](https://github.com/electron/electron).
+
+![Wayward](http://i.imgur.com/QM0SEK4.png)
