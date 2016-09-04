@@ -59,3 +59,9 @@ A business simulation game where you replay the history of game development. <a 
 [Shonen Idle Z](http://shonenidlez.com/) is a free-to-play idle game inspired in classic manga. It´s a single game made in HTML5 as a web game originaly but then was built using [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks) to be a desktop executable ready to be played in [Steam](http://store.steampowered.com/app/492800/).
 
 ![Shonen Idle Z](http://imgur.com/LrYNtv8.gif)
+
+### The Curious Expedition
+
+[The Curious Expedition](http://curious-expedition.com) is a roguelike expedition simulation set in the late 19th century. Together with famous historical personalities, players will venture on unprecedented expeditions to regions never explored before for fame, science and treasures. They will put on their pith helmets and khakis and make their way through a lush, procedurally generated world full of wonder and mystery. Its the first game by [Maschinen-Mensch](http://maschinen-mensch.com). The game was developed in CoffeeScript and using a custom Canvas-based engine. NW.js and Greenworks were used to package the game on Steam.
+
+![The Curious Expedition](http://imgur.com/v7NPYWh.gif)
