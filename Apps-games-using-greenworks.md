@@ -71,3 +71,13 @@ A business simulation game where you replay the history of game development. <a 
 [Wayward](http://www.waywardgame.com/) is a turn-based, top-down, wilderness survival roguelike. In Wayward, there is a large focus on simulation, survival and openness. There are no classes; there are no levels. Progression of your character depends on individual skill and stat gains by your interactions with items or objects in the world. You are free to play and explore the game in any fashion you wish. It uses a custom WebGL-based engine written in [TypeScript](https://github.com/Microsoft/TypeScript), along with a customized version of [greenworks](https://github.com/greenheartgames/greenworks) and deployed via [Electron](https://github.com/electron/electron).
 
 ![Wayward](http://i.imgur.com/QM0SEK4.png)
+
+### Along the Edge
+
+[Along the Edge](http://alongtheedge-game.com/) is an interactive graphic novel for PC, Mac and Linux. It’s an adult narrative game, set in the European countryside, where your choices impact the main character’s personality and appearance.
+
+Story: Daphné is at a dead-end. She’s unsatisfied by her personal and professional life. So, when she inherits an old family house in a remote part of the country, she jumps at the opportunity to start anew. Does she decide to embrace her legacy or does she hang on to her old way of life?
+
+The game is built with [Electron](https://github.com/electron/electron) and uses [greenworks](https://github.com/greenheartgames/greenworks) to integrate [Steam](http://store.steampowered.com/app/504390/) features. For a full list of libraries, please refer to our <a href="http://alongtheedge-game.com/license//">license page</a>.
+
+![Along the Edge](http://i.imgur.com/zYujH7j.png)
