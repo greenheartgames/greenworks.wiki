@@ -81,3 +81,11 @@ Story: Daphné is at a dead-end. She’s unsatisfied by her personal and profess
 The game is built with [Electron](https://github.com/electron/electron) and uses [greenworks](https://github.com/greenheartgames/greenworks) to integrate [Steam](http://store.steampowered.com/app/504390/) features. For a full list of libraries, please refer to our <a href="http://alongtheedge-game.com/license//">license page</a>.
 
 ![Along the Edge](http://i.imgur.com/zYujH7j.png)
+
+### Screeps
+
+[Screeps](http://store.steampowered.com/app/464350) is a MMO RTS sandbox game for programmers, wherein the core mechanic is programming your units AI. With all the attributes of a full-fledged strategy game, you control your colony by writing real JavaScript which operate 24/7 in the single persistent world filled by other players on par with you. 
+
+This is a browser-based online game, and it includes a client package built with NW.js and greenworks, so players are also able to play it on Steam.
+
+![Screeps](http://cdn.akamai.steamstatic.com/steam/apps/464350/ss_91529f0a90e933b95048e458e128afa5bdfc01d5.1920x1080.jpg?t=1475067130)
