@@ -1,3 +1,5 @@
+**NOTE: The content in this wiki page is deprecated. For official documentation on v0.6.0 or later, see [docs](https://github.com/greenheartgames/greenworks/tree/master/docs).**
+
 The Greenworks API can be accessed by creating an instance of the related node module.
 
 Example:
