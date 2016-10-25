@@ -89,3 +89,15 @@ The game is built with [Electron](https://github.com/electron/electron) and uses
 This is a browser-based online game, and it includes a client package built with NW.js and greenworks, so players are also able to play it on Steam.
 
 ![Screeps](http://cdn.akamai.steamstatic.com/steam/apps/464350/ss_91529f0a90e933b95048e458e128afa5bdfc01d5.1920x1080.jpg?t=1475067130)
+
+### Synchrom
+
+[Synchrom](http://store.steampowered.com/app/393740) is a new genre of immersive focus game. Revisiting shooter, musical and puzzle game mechanics, it rises your skill to a new level. 
+
+In this new kind of music game mixing reflexes, anticipation and sense of rhythm, you can take control of a Synchrom, a mysterious spiritual device that can channel the pulses of light energy. Your mission is to defend the Light against Cryptangles, a race of chromophage machine-gods. 
+
+Making quick decisions based on both musical and visual elements is the key to lead your Synchrom to the victory. Your inner focus ability is our last hope. 
+
+Synchrom is built upon, NW.js and Greenworks so its playable as a standalone client on Steam. It uses libs such as Three.js and Howler.js to access native apis for rendering and sound.
+
+![Synchrom Screenshot](http://www.morphiks.com/synchrom/presskit/synchrom/images/sc2.png)
