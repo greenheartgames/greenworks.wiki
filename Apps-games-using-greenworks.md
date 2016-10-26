@@ -1,4 +1,4 @@
-(if you are using greenworks, please feel free to add your app/game at the end of this page - we'd also appreciate if you let us know of your project via twitter: @greenheartgames)
+(If you are using greenworks, please feel free to add your app/game at the end of this page - we'd also appreciate if you let us know of your project via twitter: [@greenheartgames](https://twitter.com/greenheartgames))
 
 ### Game Dev Tycoon
 
