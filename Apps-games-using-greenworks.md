@@ -101,3 +101,12 @@ Making quick decisions based on both musical and visual elements is the key to l
 Synchrom is built upon, NW.js and Greenworks so its playable as a standalone client on Steam. It uses libs such as Three.js and Howler.js to access native apis for rendering and sound.
 
 ![Synchrom Screenshot](http://www.morphiks.com/synchrom/presskit/synchrom/images/sc2.png)
+
+### Demonheart
+[Demonheart](https://www.rollingcrown.com/demonheart/) is an otome visual novel in a dark fantasy setting, with a protagonist whose personality is completely up to the player thanks to extensive dialog choices.
+
+_Story: Bright, a young woman from a small, peaceful town, becomes the assistant of the famous healer-witch Orchid. Benevolent, calm and beloved by all, Orchid hides dark secrets that Bright begins to uncover. Bright is drawn into a world of darkness and treachery. It seems she can never be alone again - for a powerful demonic presence has taken an interest in her activities, and his voice enters her mind at the most inappropriate times._
+
+Demonheart is built with NW.js and thanks to Greenworks players can experience it on [Steam](http://store.steampowered.com/app/578900/Demonheart/) with achievements and cloud saves.
+
+![Demonheart screenshot](http://cdn.akamai.steamstatic.com/steam/apps/578900/ss_5616b865b9b15a96caffc960a5832a5e4ab76530.1920x1080.jpg)
