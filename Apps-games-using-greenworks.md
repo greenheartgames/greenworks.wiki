@@ -1,16 +1,22 @@
 (If you are using greenworks, please feel free to add your app/game at the end of this page - we'd also appreciate if you let us know of your project via twitter: [@greenheartgames](https://twitter.com/greenheartgames))
 
+***
+
 ### Game Dev Tycoon
 
 A business simulation game where you replay the history of game development. <a href="http://www.greenheartgames.com/app/game-dev-tycoon/">Game Dev Tycoon</a> was one of the first node-webkit powered games on Steam and uses <a href="https://github.com/greenheartgames/greenworks">greenworks</a> to integrate node-webkit with Steamworks. For a full list of libraries used see the <a href="http://www.greenheartgames.com/credits/game-dev-tycoon/">credits page</a>.
 
 ![Game Dev Tycoon Screenshot](http://i.imgur.com/nPfKnmL.png?1)
 
+***
+
 ### Super Game Jam
 
 [Super Game Jam](http://supergamejam.com/) is an engaging new documentary series following some of the world’s most talented indie game developers doing what they do best. Filmed in five cities over a six month time period, each episode pairs two indie developers together for 48 hours and challenges them to create a game based on a theme suggested by their peers. The app was built on [Ember.js](http://emberjs.com/), [node-webkit](https://github.com/rogerwang/node-webkit), [Bootstrap](http://getbootstrap.com/) and [Greenworks](https://github.com/greenheartgames/greenworks).
 
-![SuperGameJam Screenshot](http://legrudgerugged.com/img/supergamejam-screen.png)
+![SuperGameJam Screenshot](http://cdn.edgecast.steamstatic.com/steam/apps/288290/ss_bc51a3679006aaa867f138902ebfc1671a5cd0ae.jpg)
+
+***
 
 ### A Wizard's Lizard
 
@@ -18,17 +24,23 @@ A business simulation game where you replay the history of game development. <a 
 
 ![A Wizard's Lizard](http://www.wizardslizard.com/media/images/screenshots/1.jpg)
 
+***
+
 ### QbQbQb
 
 [QbQbQb](http://qbqbqb.rezoner.net) is an atmospheric arcade game full of discreet details and intensive music. CO-OP and single player modes designed to satisfy both hardcore and casual players. 
 
-![QbQbQb](http://i.imgur.com/ghWqClA.png) 
+![QbQbQb](http://i.imgur.com/ghWqClA.png)
+
+***
 
 ### The Depths of Tolagal
 
 [The Depths of Tolagal](http://the-depths-of-tolagal.com/) is an addictive roguelike dungeon crawler with an emphasis on tactical combat. Greenworks was used to support achievements in the [Steam version](http://store.steampowered.com/app/340600/) of the game.
 
-![The Depths of Tolagal](http://the-depths-of-tolagal.com/media/ss3_Z3COE3u.png)
+![The Depths of Tolagal](http://cdn.edgecast.steamstatic.com/steam/apps/340600/ss_fe5f127a8525eb64935fee9bcb16a869c789bcc8.jpg)
+
+***
 
 ### Goblins & Grottos
 
@@ -36,17 +48,23 @@ A business simulation game where you replay the history of game development. <a 
 
 ![Goblins & Grottos](http://i.imgur.com/lRYxE0B.gif)
 
+***
+
 ### The Settlers Online
 
 [The Settlers Online](http://www.thesettlersonline.com?pid=TSO_WW_30_0439_06_195_22_1215_00)  is a browser game based on the famous The Settlers series. Players can seize territory and explore new lands in a gaming experience built for everyone to enjoy, from The Settlers newbies to old-school gamers. They need to build their city brick by brick and lead it to glorious prosperity. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/354640).
 
 ![The Settlers Online](http://static2.cdn.ubi.com/forums/de/bluebyte/TSO_2014_01_MayorHouse_Residences.png)
 
+***
+
 ### Anno Online
 
 [Anno Online](http://en.anno-online.com?pid=ANO_WW_30_0439_06_195_22_1215_00) is a free-to-play city-builder game that lets you develop from small suburbs to big magnificent metropolises in the medieval times. Based on the classical Anno series Anno Online gives players new opportunities to build thriving cities and establish great economies. The App was built with [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks), so players are also able to play it on [Steam](http://store.steampowered.com/app/336510).
 
-![Anno Online](http://static2.cdn.ubi.com/forums/de/bluebyte/AO_2015_LargeCity.png)
+![Anno Online](http://cdn.edgecast.steamstatic.com/steam/apps/336510/ss_d8a6b023398bc6fa1255fd8651d25f107952367a.jpg)
+
+***
 
 ### Might & Magic Heroes Online
 
@@ -54,11 +72,15 @@ A business simulation game where you replay the history of game development. <a 
 
 ![Might & Magic Heroes Online](http://static2.cdn.ubi.com/forums/de/bluebyte/MMHO_150512_guild_province2.jpg)
 
+***
+
 ### Shonen Idle Z
 
 [Shonen Idle Z](http://shonenidlez.com/) is a free-to-play idle game inspired in classic manga. It´s a single game made in HTML5 as a web game originaly but then was built using [node-webkit](https://github.com/rogerwang/node-webkit) and [greenworks](https://github.com/greenheartgames/greenworks) to be a desktop executable ready to be played in [Steam](http://store.steampowered.com/app/492800/).
 
 ![Shonen Idle Z](http://imgur.com/LrYNtv8.gif)
+
+***
 
 ### The Curious Expedition
 
@@ -66,11 +88,15 @@ A business simulation game where you replay the history of game development. <a 
 
 ![The Curious Expedition](http://imgur.com/v7NPYWh.gif)
 
+***
+
 ### Wayward
 
 [Wayward](http://www.waywardgame.com/) is a turn-based, top-down, wilderness survival roguelike. In Wayward, there is a large focus on simulation, survival and openness. There are no classes; there are no levels. Progression of your character depends on individual skill and stat gains by your interactions with items or objects in the world. You are free to play and explore the game in any fashion you wish. It uses a custom WebGL-based engine written in [TypeScript](https://github.com/Microsoft/TypeScript), along with a customized version of [greenworks](https://github.com/greenheartgames/greenworks) and deployed via [Electron](https://github.com/electron/electron).
 
 ![Wayward](http://i.imgur.com/QM0SEK4.png)
+
+***
 
 ### Along the Edge
 
@@ -82,13 +108,17 @@ The game is built with [Electron](https://github.com/electron/electron) and uses
 
 ![Along the Edge](http://i.imgur.com/zYujH7j.png)
 
+***
+
 ### Screeps
 
 [Screeps](http://store.steampowered.com/app/464350) is a MMO RTS sandbox game for programmers, wherein the core mechanic is programming your units AI. With all the attributes of a full-fledged strategy game, you control your colony by writing real JavaScript which operate 24/7 in the single persistent world filled by other players on par with you. 
 
 This is a browser-based online game, and it includes a client package built with NW.js and greenworks, so players are also able to play it on Steam.
 
-![Screeps](http://cdn.akamai.steamstatic.com/steam/apps/464350/ss_91529f0a90e933b95048e458e128afa5bdfc01d5.1920x1080.jpg?t=1475067130)
+![Screeps](http://cdn.akamai.steamstatic.com/steam/apps/464350/ss_91529f0a90e933b95048e458e128afa5bdfc01d5.jpg)
+
+***
 
 ### Synchrom
 
@@ -100,7 +130,9 @@ Making quick decisions based on both musical and visual elements is the key to l
 
 Synchrom is built upon, NW.js and Greenworks so its playable as a standalone client on Steam. It uses libs such as Three.js and Howler.js to access native apis for rendering and sound.
 
-![Synchrom Screenshot](http://www.morphiks.com/synchrom/presskit/synchrom/images/sc2.png)
+![Synchrom Screenshot](http://cdn.edgecast.steamstatic.com/steam/apps/393740/ss_29171bdb1d70010fdf5336958b0989e53c14e526.jpg)
+
+***
 
 ### Demonheart
 [Demonheart](https://www.rollingcrown.com/demonheart/) is an otome visual novel in a dark fantasy setting, with a protagonist whose personality is completely up to the player thanks to extensive dialog choices.
@@ -109,4 +141,6 @@ _Story: Bright, a young woman from a small, peaceful town, becomes the assistant
 
 Demonheart is built with NW.js and thanks to Greenworks players can experience it on [Steam](http://store.steampowered.com/app/578900/Demonheart/) with achievements and cloud saves.
 
-![Demonheart screenshot](http://cdn.akamai.steamstatic.com/steam/apps/578900/ss_5616b865b9b15a96caffc960a5832a5e4ab76530.1920x1080.jpg)
+![Demonheart screenshot](http://cdn.akamai.steamstatic.com/steam/apps/578900/ss_5616b865b9b15a96caffc960a5832a5e4ab76530.jpg)
+
+***
