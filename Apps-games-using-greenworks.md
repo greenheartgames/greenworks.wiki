@@ -154,14 +154,14 @@ Demonheart is built with NW.js and thanks to Greenworks players can experience i
 ***
 
 ### Res Judicata: Vale of Myth
-[Res Judicata: Vale of Myth](http://store.steampowered.com/app/670970/Res_Judicata_Vale_of_Myth/)
-.  [http://store.steampowered.com/app/670970/Res_Judicata_Vale_of_Myth/].
+[Res Judicata: Vale of Myth](http://store.steampowered.com/app/670970/Res_Judicata_Vale_of_Myth/) A JRPG combining Western alternative history and mythology elements with Japanese RPG gameplay.
+ [http://store.steampowered.com/app/670970/Res_Judicata_Vale_of_Myth/].
 
 _Story: It all started with a drunken bet - kill the Culebre and make a sack of gold. After being swindled out of the prize money, things got heated fast. Now Garbhan, a Scottish Highlander, and Francis, a bard notorious for his inability to sing, reluctantly depart on a journey together._
 
 Thanks to Greenworks, players can experience Vale of Myth on [Steam]
  (http://store.steampowered.com/app/670970/Res_Judicata_Vale_of_Myth/) with full achievement, stat and cloud save support.
 
-![Vale of Myth screenshot](http://cdn.edgecast.steamstatic.com/steam/apps/670970/ss_a99de23abcd3a41c31086d0f6f20a3ab0f2a3a29.1920x1080.jpg)
+![Vale of Myth screenshot](http://cdn.edgecast.steamstatic.com/steam/apps/670970/ss_a99de23abcd3a41c31086d0f6f20a3ab0f2a3a29.jpg)
 
 ***
