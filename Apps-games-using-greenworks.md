@@ -165,3 +165,11 @@ Thanks to Greenworks, players can experience Vale of Myth on [Steam]
 ![Vale of Myth screenshot](http://cdn.edgecast.steamstatic.com/steam/apps/670970/ss_a99de23abcd3a41c31086d0f6f20a3ab0f2a3a29.jpg)
 
 ***
+### Yeah Jam Fury: U, Me, Everybody!
+[Yeah Jam Fury: U, Me, Everybody!](http://wes-plus.com/yeahjamfury/) is a wacky puzzle-platformer that tests your speed and ingenuity in over 100 levels of smiling face blocks. In the game you must utilize three of your noisy egos to create blocks, scale walls, and destroy everything in the way of your righteous mango. 
+
+We were able to utilize Cloud Saving, Workshop content, and Achievements in the [Steam Version](http://store.steampowered.com/app/633930/Yeah_Jam_Fury_U_Me_Everybody/) of the game all thanks to Greenworks and [Electron](https://github.com/electron/electron).
+
+![Yeah Jam Fury: U, Me, Everybody!](https://i.imgur.com/nFhrUVo.png/)
+
+***
