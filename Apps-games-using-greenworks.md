@@ -173,3 +173,10 @@ Players are granted Cloud Save support, Workshop content, and Achievements in th
 ![Yeah Jam Fury: U, Me, Everybody!](https://i.imgur.com/nFhrUVo.png/)
 
 ***
+
+### CasinoRPG
+Play the tables or own the strip in this Vegas-themed MMORPG that merges role-playing, tycoon, city-building and your favorite casino games. [CasinoRPG](https://casinorpg.com) offers achievements, micro-transactions and subscriptions in the [Steam version of the game](http://store.steampowered.com/app/658970/CasinoRPG/) thanks to Greenworks and Electron.
+
+![CasinoRPG](https://i.imgur.com/juOCKX5.jpg)
+
+***
