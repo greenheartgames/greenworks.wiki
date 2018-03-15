@@ -180,3 +180,12 @@ Play the tables or own the strip in this Vegas-themed MMORPG that merges role-pl
 ![CasinoRPG](https://i.imgur.com/juOCKX5.jpg)
 
 ***
+
+### #WarGames
+[#WarGames](http://store.steampowered.com/app/779420/WarGames/) is an interactive series that provides an experience unique to you. As you watch #WarGames, you select which screen to view - flipping between the webcams of a group of hackers as they debate their next move or cycling between hacked security cameras as the group works together to sneak into a hotel room. The show learns what you're interested in, which characters you like most, and which elements of the protagonist's struggle you identify with, by the feeds that you focus on. These choices affect Kelly's personality, determining how serious she will be and how she will react to future situations. You aren't just watching #WarGames, you're helping build Kelly's character, influencing her and the story as it unfolds!
+
+![#WarGames](https://d1w2zhnqcy4l8f.cloudfront.net/content/falcon/production/playlists/wg01/sharing-180314033108.jpg)
+
+
+
+***
