@@ -186,6 +186,13 @@ Play the tables or own the strip in this Vegas-themed MMORPG that merges role-pl
 
 ![#WarGames](https://d1w2zhnqcy4l8f.cloudfront.net/content/falcon/production/playlists/wg01/sharing-180314033108.jpg)
 
+***
 
+### [Asylamba: Influence](https://asylamba.com)
+Asylamba Influence is the new game from RTFM Corp. This game combines aspects of a puzzle-game with a nervous real-time strategy game. It will immerse you in a galaxy shared between several prestigious civilizations on a futuristic and refined interface. In Influence, you will lead a civilization and be responsible for its expansion into the galaxy. But there is no point in resorting to violence because the best weapon is the influence of your culture.
+
+The game is available on [Steam](https://store.steampowered.com/app/756240/Asylamba_Influence/) for Windows, MacOS and Linux.
+
+![Asylamba Influence](https://asylamba.com/public/media/files/sources/game.png)
 
 ***
