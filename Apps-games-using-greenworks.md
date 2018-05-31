@@ -198,10 +198,9 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 ***
 
 ### GM Forge - Virtual Tabletop
-[GM Forge - Virtual Tabletop](https://store.steampowered.com/app/842250/GM_Forge__Virtual_Tabletop/)
 
-GM Forge is a Standalone Virtual Tabletop with competitive features, making it a good affordable alternative. When you buy a copy of GM Forge, your friends join you through their web browser without purchasing a copy.
+[GM Forge](https://store.steampowered.com/app/842250/GM_Forge__Virtual_Tabletop/) is a Standalone Virtual Tabletop with competitive features, making it a good affordable alternative. When you buy a copy of GM Forge, your friends join you through their web browser without purchasing a copy.
 
-![GM Forge - Virtual Tabletop](https://www.gmforge.io/content/artfeature7.png)
+![GM Forge - Virtual Tabletop](https://i.imgur.com/ym4qWc5.jpg)
 
 ***
