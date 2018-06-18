@@ -204,3 +204,9 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 ![GM Forge - Virtual Tabletop](https://i.imgur.com/ym4qWc5.jpg)
 
 ***
+
+### Firmament Wars
+
+Firmament Wars is a fast-paced multiplayer real-time strategy game that supports up to 8 players on a variety of maps. [Firmament Wars is available on Steam](https://store.steampowered.com/app/849790/Firmament_Wars) for Windows.
+
+![Firmament Wars Screenshot](https://nevergrind.com/blog/wp-content/uploads/2018/06/Image5.jpg)
