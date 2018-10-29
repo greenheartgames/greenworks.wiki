@@ -210,3 +210,11 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 [Firmament Wars is a multiplayer real-time strategy game](https://nevergrind.com/blog/about-firmament-wars/) that supports up to 8 players on a variety of maps. [Firmament Wars is available on Steam](https://store.steampowered.com/app/849790/Firmament_Wars) for Windows.
 
 ![Firmament Wars Screenshot](https://nevergrind.com/blog/wp-content/uploads/2018/06/Image5.jpg)
+
+***
+
+### Desktop Tree
+
+[Desktop Tree](https://store.steampowered.com/app/913110/Desktop_Tree/) is a desktop widget type game that simulates a potted tree on your desktop. It utilizes the transparent window feature of nw.js to create the widget like UI and uses greenworks so it can access Steam achievements and cloud. 
+
+![Desktop Tree Screenshot](http://cdn.akamai.steamstatic.com/steam/apps/913110/ss_1118e7bb8ef5c56b74c7ecd62c3323a336abe21f.jpg)
