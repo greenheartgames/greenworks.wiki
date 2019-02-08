@@ -226,3 +226,11 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 [Bad Pad](https://store.steampowered.com/app/517210/Bad_Pad/) is a metal pumped metroidvania platfomer about a gamepad's buttons who came to life. Oozing with original music and storytelling songs, all in the spirit of metal. Join Square in his adventures, survive Evil Pen's hellish castles, help save Hexa and TZ and probably the rest of the world!
 
 ![](http://badpadgame.com/presskit/images/promo4.png)
+
+***
+
+### Startup Company
+
+[Startup Company](http://store.steampowered.com/app/606800/Startup_Company/) is a business simulation sandbox game. You're the CEO of a small startup and are eager to grow your company. With a small investment, you set out to build an amazing website to compete against the largest tech giants in the world and dream of becoming the most valuable company in history!
+
+![Startup Company Screenshot](https://www.startupcompanygame.com/screenshots/office.jpg)
