@@ -52,6 +52,23 @@ One possible solution to this would be, to insert a small 1x1 pixel canvas eleme
 
 Now Node-Webkit will redraw every frame at the current refresh rate (in most cases 60 fps). This hack might not be necessary for game using WebGL because a canvas is probably already refreshed every frame for rendering.
 
+**Notice:** In the latest electron versions, it might be required that the canvas fills the whole screen (Otherwise only the part of the window where the canvas is located in will get redrawn, and thus the overlay will flicker / look buggy). It is fine to put it in the page background though, for example with:
+
+```css
+#steamOverlayCanvasFix {
+  position: fixed;
+  top: 0px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.01;
+  pointer-events: none;
+  z-index: -1;
+}
+```
+
 If this doesn't seem to work, try adding the chromium flag `--in-process-gpu` to your package.json as well. In case your window just stays blank, it might be required to also add `--disable-direct-composition`.
 
 If the overlay appears strange, like other background windows are mixing with it try to remove the transparent flag in windows property of package json.
