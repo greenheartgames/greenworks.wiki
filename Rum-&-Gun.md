@@ -1,3 +1,0 @@
-[Rum & Gun](https://store.steampowered.com/app/1210800/Rum__Gun/) is a pirate ARPG using a custom-made WebGL game engine. For the Electron-based desktop release, thanks to Greenworks, the one person team could implement Steam achievements and Workshop integration in a matter of days. 
-
-![rumandgun](https://steamcdn-a.akamaihd.net/steam/apps/1210800/ss_965e2c442fd74fe89df74c218015a6e3b49f91bb.1920x1080.jpg?t=1587674966)
