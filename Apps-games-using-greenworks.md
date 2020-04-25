@@ -242,3 +242,11 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 [Farragnarok](https://store.steampowered.com/app/929640/Farragnarok/) is a peaceful tree growing game with definitely no secrets.
 
 ![Farragnarok Screenshot](http://www.farragnarok.com/presskit/images/vault.png)
+
+***
+
+### Rum & Gun
+
+[Rum & Gun](https://store.steampowered.com/app/1210800/Rum__Gun/) is a pirate ARPG using a custom-made WebGL game engine. When creating the Electron-based desktop release, using Greenworks enabled the one-person team to implement Steam Workshop and Achievements in a couple of days. 
+
+![Rum and Gun](https://steamcdn-a.akamaihd.net/steam/apps/1210800/ss_965e2c442fd74fe89df74c218015a6e3b49f91bb.1920x1080.jpg?t=1587674966)
