@@ -256,5 +256,6 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 ### Selfless Heroes
 
 [Selfless Heroes](https://store.steampowered.com/app/1273450/Selfless_Heroes) is a open-ended puzzle game using Phaser 3. Using an easy drag and drop interface, you design an AI for your heroes to solve puzzles and progress through to the end of each dungeon level. Greenworks made it really easy to adapt the game for Steam.
+Selfless Heroes is open source and available on [github](https://github.com/felicien-brochu/selflessheroes). The game is completely free for education purposes.
 
 ![Selfless Heroes](https://raw.githubusercontent.com/felicien-brochu/selflessheroes/master/images/screenshot0_en.png)
