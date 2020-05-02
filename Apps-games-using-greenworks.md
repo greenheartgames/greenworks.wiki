@@ -250,3 +250,11 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 [Rum & Gun](https://store.steampowered.com/app/1210800/Rum__Gun/) is a pirate ARPG using a custom-made WebGL game engine. When creating the Electron-based desktop release, using Greenworks enabled the one-person team to implement Steam Workshop and Achievements in a couple of days. 
 
 ![Rum and Gun](https://steamcdn-a.akamaihd.net/steam/apps/1210800/ss_965e2c442fd74fe89df74c218015a6e3b49f91bb.1920x1080.jpg?t=1587674966)
+
+***
+
+### Selfless Heroes
+
+[Selfless Heroes](https://store.steampowered.com/app/1273450/Selfless_Heroes) is a open-ended puzzle game using Phaser 3. Using an easy drag and drop interface, you design an AI for your heroes to solve puzzles and progress through to the end of each dungeon level. Greenworks made it really easy to adapt the game for Steam.
+
+![Selfless Heroes](https://raw.githubusercontent.com/felicien-brochu/selflessheroes/master/images/screenshot0_en.png)
