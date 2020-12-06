@@ -259,3 +259,12 @@ The game is available on [Steam](https://store.steampowered.com/app/756240/Asyla
 Selfless Heroes is open source and available on [github](https://github.com/felicien-brochu/selflessheroes). The game is completely free for education purposes.
 
 ![Selfless Heroes](https://raw.githubusercontent.com/felicien-brochu/selflessheroes/master/images/screenshot0_en.png)
+
+***
+
+### Extortion
+
+[Extortion](https://store.steampowered.com/app/1299430/Extortion/) is a game about a computer engineer being blackmailed to hack some servers. The whole gameplay happen on a linux alike console and the player have to evolve in the story on that console. Greenworks was really helpful to integrate Steam Cloud and Achievements in the game.  
+The project is build on React, NW.js and Greenworks.  
+
+![Extortion](https://steamcdn-a.akamaihd.net/steam/apps/1299430/ss_e4a50f2367c791cdbcad59eb9ddcd73a8f7ffdf0.1920x1080.jpg)
