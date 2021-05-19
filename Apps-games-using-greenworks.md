@@ -271,6 +271,6 @@ The project is build on React, NW.js and Greenworks.
 
 ### Wirewalk()↳
 
-[Wirewalk()↳](https://store.steampowered.com/app/1636700/Wirewalk/) is an adventure where you raid virus-riddled systems for the lols.
+[Wirewalk()↳](https://store.steampowered.com/app/1636700/Wirewalk/) is a pixel art adventure where you raid virus-riddled systems for the lols.
 
-![Wirewalk()↳](https://cdn.akamai.steamstatic.com/steam/apps/1636700/extras/lucy_eng.gif?t=1621444026)
+![Wirewalk()↳](https://cdn.akamai.steamstatic.com/steam/apps/1636700/ss_7704fae5cb76b7dc2030511bccdcf5ce34170d49.1920x1080.jpg?t=1621444026)
