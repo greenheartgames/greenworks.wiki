@@ -282,4 +282,4 @@ The project is build on React, NW.js and Greenworks.
 
 Technologies behind - Phaser, Transcrypt, Electron, and Greenworks that was used for implementing Steam achievements.
 
-![Wirewalk()↳](https://provodnikgames.com/images/DullGrey_1920x1080.jpg)
+![Dull Grey](https://cdn.cloudflare.steamstatic.com/steam/apps/1676550/ss_2fd31c2b18ec220843fdca05cbfe008659ad8cb2.600x338.jpg?t=1635461952)
