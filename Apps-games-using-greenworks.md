@@ -292,7 +292,7 @@ Technologies behind - Phaser, Transcrypt, Electron, and Greenworks that was used
 ### PCI Public Crime Investigation
 
 [PCI Public Crime Investigation](https://store.steampowered.com/app/1788120/PCI_Public_Crime_Investigation) is a realistic and immersive criminal investigation game.  
-Video statements, interactive dialogues, photos of crime scenes and clues, interactive police interrogation videos… Unravel the story, collect evidence, conduct searches, find the murderers and their motive and make sure that justice is served.  
-Greenworks is used to authenticate the user on the web server, that allow us to do account linking, server-side app ownership check and server-side achivements.
+Video statements, interactive dialogues, photos of crime scenes and clues, interactive police interrogation videos… Unravel the story, collect evidences, conduct searches, find the murderers and their motive and make sure that justice is served.  
+Greenworks is used to authenticate Steam user on the web server, that allow us to do account linking, server-side app ownership check and server-side achievements.
 
 ![PCI Public Crime Investigation](https://cdn.cloudflare.steamstatic.com/steam/apps/1788120/capsule_616x353.jpg)
