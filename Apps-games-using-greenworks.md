@@ -296,3 +296,18 @@ Video statements, interactive dialogues, photos of crime scenes and clues, inter
 Greenworks is used to authenticate Steam user on the web server, that allow us to do account linking, server-side app ownership check and server-side achievements.
 
 ![PCI Public Crime Investigation](https://cdn.cloudflare.steamstatic.com/steam/apps/1788120/capsule_616x353.jpg)
+
+### Deadswitch 3
+[Deadswitch 3](https://store.steampowered.com/app/1131080/Deadswitch_3/) is a fast-paced 2D multiplayer shooter. Experience action-packed combat with hundreds of weapons and multiple solo and team-based game modes.
+
+![Deadswitch 3](https://store.steampowered.com/gfxproxy/betagfx/apps/1131080/header.jpg?t=1690836104)
+
+### Dinogen Online
+[Dinogen Online](https://store.steampowered.com/app/2152990/Dinogen_Online/) is an action-packed 2D multiplayer top-down shooter. Play as a human or dinosaur with hundreds of weapons, game modes, and maps!
+
+![Dinogen Online](https://store.steampowered.com/gfxproxy/betagfx/apps/2152990/header.jpg?t=1690836004)
+
+### Arsenal Online
+[Arsenal Online](https://store.steampowered.com/app/2641740/Arsenal_Online/) is a high-octane 2D shooter. Put your shooting skills to the test with over 200 weapons and attachments. Play game modes solo or co-op online!
+
+![Arsenal Online](https://store.steampowered.com/gfxproxy/betagfx/apps/2641740/header.jpg?t=1701923570)
